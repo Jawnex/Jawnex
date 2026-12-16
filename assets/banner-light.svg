@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="JawneX — Business-driven AI Application Engineer">
+  <!-- JawneX brand banner (light theme) -->
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#1f6feb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#bgL)" stroke="#d0d7de" stroke-width="2"/>
+  <!-- left accent bar -->
+  <rect x="64" y="92" width="10" height="136" rx="5" fill="url(#accL)"/>
+  <!-- name -->
+  <text x="104" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="700" fill="#1f2328" letter-spacing="1">JawneX</text>
+  <!-- positioning -->
+  <text x="106" y="210" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="600" fill="#0969da">Business-driven AI Application Engineer</text>
+  <!-- motto -->
+  <text x="106" y="254" font-family="'Segoe UI','Helvetica Neue',Arial,'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" fill="#57606a">Product-minded. Engineering-driven. AI-native.</text>
+  <!-- chinese positioning -->
+  <text x="106" y="292" font-family="'PingFang SC','Microsoft YaHei','Segoe UI',Arial,sans-serif" font-size="19" fill="#6e7781">业务驱动型 AI 应用工程师 · 从业务问题出发，构建可靠的 AI 应用</text>
+</svg>
