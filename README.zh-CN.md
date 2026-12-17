@@ -9,7 +9,11 @@
 
 **业务驱动型 AI 应用工程师**
 
-[个人作品集](https://jawnex-portfolio.jawnex.workers.dev) · [English](./README.md)
+<a href="https://jawnex-portfolio.jawnex.workers.dev"><img src="./assets/cta-portfolio-zh.svg" alt="浏览我的在线作品集 ↗" width="460"></a>
+
+探索我的产品设计、AI 应用、工程实践，以及项目背后的思考与实现过程。
+
+[直达链接](https://jawnex-portfolio.jawnex.workers.dev) · [English](./README.md)
 
 ---
 

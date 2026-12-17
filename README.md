@@ -9,7 +9,11 @@
 
 **Business-driven AI Application Engineer**
 
-[Portfolio](https://jawnex-portfolio.jawnex.workers.dev) · [中文介绍](./README.zh-CN.md)
+<a href="https://jawnex-portfolio.jawnex.workers.dev"><img src="./assets/cta-portfolio-en.svg" alt="Explore My Portfolio ↗" width="460"></a>
+
+Explore my product design, AI applications, engineering projects, and the stories behind them.
+
+[Direct link](https://jawnex-portfolio.jawnex.workers.dev) · [中文介绍](./README.zh-CN.md)
 
 ---
 
